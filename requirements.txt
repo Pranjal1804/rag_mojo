@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+bs4
+requests
+python-dotenv
+tiktoken
+ollama
+sentence-transformers
+html2text
